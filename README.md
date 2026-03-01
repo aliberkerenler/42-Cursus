@@ -1,7 +1,7 @@
-# 42 Istanbul Main-Cursus – Ali Berke ⭐
+# 42 Istanbul – AERENLER ⭐
 
-Welcome! This repository contains my **42 Istanbul Main-Cursus** projects.  
-Projects are updated as I progress through the curriculum. All completed projects are **here**.
+Welcome! This repository has been created as part of the **42 curriculum** by ***aliberkerenler***.
+Projects are updated as I progress through the curriculum. All **completed projects** are here.
 
 ---
 
@@ -17,7 +17,7 @@ Projects are updated as I progress through the curriculum. All completed project
 | `philosophers`        | ✅ Done |
 | `push_swap`           | ✅ Done |
 | `so_long`             | ✅ Done |
-| `cpp modules 00-02`   | ✅ Done |
+| `cpp modules 00-03`   | ✅ Done |
 
 ---
 
