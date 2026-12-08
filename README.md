@@ -17,7 +17,8 @@ Projects are updated as I progress through the curriculum. All **completed proje
 | `philosophers`        | ✅ Done |
 | `push_swap`           | ✅ Done |
 | `so_long`             | ✅ Done |
-| `cpp modules 00-03`   | ✅ Done |
+| `cpp modules 00-04`   | ✅ Done |
+| `ft_irc`              | ✅ Done |
 
 ---
 
